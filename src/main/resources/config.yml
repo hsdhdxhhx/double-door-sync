@@ -1,0 +1,20 @@
+# Skip syncing when the player is sneaking
+ignore-while-sneaking: true
+
+# Sync paired double doors
+sync-doors: true
+
+# Sync adjacent matching trapdoors facing the same direction
+sync-trapdoors: true
+
+# Sync adjacent matching fence gates facing the same direction
+sync-fence-gates: true
+
+messages:
+  prefix: "<gray>[<gold>DoubleDoorSync<gray>] "
+  toggled-on: "<green>Double door syncing enabled."
+  toggled-off: "<yellow>Double door syncing disabled."
+  reloaded: "<green>Configuration reloaded."
+  no-permission: "<red>You do not have permission to use this command."
+  players-only: "<red>This command can only be used by players."
+  usage: "<yellow>Usage: /doubledoorsync <toggle|reload>"

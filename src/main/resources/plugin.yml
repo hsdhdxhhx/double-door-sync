@@ -1,0 +1,22 @@
+name: DoubleDoorSync
+version: '${version}'
+main: io.github.hsdhdxhhx.doubledoorsync.DoubleDoorSyncPlugin
+api-version: '1.21'
+description: Synchronizes double doors, adjacent trapdoors, and adjacent fence gates when opened or closed.
+authors:
+  - hsdhdxhhx
+
+commands:
+  doubledoorsync:
+    description: Toggle double door syncing or reload plugin configuration.
+    usage: /doubledoorsync <toggle|reload>
+    aliases:
+      - dds
+
+permissions:
+  doubledoorsync.use:
+    description: Allows syncing double doors, trapdoors, and fence gates and toggling personal sync state.
+    default: true
+  doubledoorsync.admin:
+    description: Allows reloading the DoubleDoorSync configuration.
+    default: op
